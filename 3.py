@@ -26,4 +26,4 @@ else:
     print(f"{nama}, kamu tidak lulus dan tidak boleh remedial.")
 
 
-
+print("Hello world")
